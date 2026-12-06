@@ -1,0 +1,11 @@
+Row,Image,Status,Details
+1,test_images\gesture_01.png,recognition_fail,
+2,test_images\gesture_02.png,recognition_pass,
+3,test_images\gesture_03.png,recognition_pass,
+4,test_images\gesture_04.png,recognition_pass,
+5,test_images\gesture_05.png,recognition_pass,
+6,test_images\gesture_06.png,recognition_pass,
+7,test_images\gesture_07.png,recognition_fail,
+8,test_images\gesture_08.png,recognition_fail,
+9,test_images\gesture_09.png,recognition_fail,
+10,test_images\gesture_10.png,recognition_pass,

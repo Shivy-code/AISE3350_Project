@@ -1,0 +1,11 @@
+Image,Conditions,Expected ours,Expected opponent,Detected ours,Detected opponent,Our count,Opponent count,Scored slots,Correct slots,Full pass,Time ms,Audited detected,Audited assigned
+test_images\gesture_01.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,RR,RR,R,RR,1,2,2,2,False,64.94770001154393,,
+test_images\gesture_02.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,RR,RS,RR,RS,2,2,4,4,True,76.58180000726134,,
+test_images\gesture_03.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,PR,RS,PR,RS,2,2,4,4,True,75.12719999067485,,
+test_images\gesture_04.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,PR,SP,PR,SP,2,2,4,4,True,76.95700001204386,,
+test_images\gesture_05.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,RS,SP,RS,SP,2,2,4,4,True,72.0879000145942,,
+test_images\gesture_06.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,RS,PR,RS,PR,2,2,4,4,True,92.26389997638762,,
+test_images\gesture_07.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,SP,PR,P,PR,1,2,2,2,False,72.21620000200346,,
+test_images\gesture_08.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,SP,RR,P,RR,1,2,2,2,False,74.11699998192489,,
+test_images\gesture_09.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,SP,SS,P,S,1,1,0,0,False,65.61330001568422,,
+test_images\gesture_10.png,Light tabletop; overhead view; visible shadows; horizontal divider; upper/lower players,PR,PP,PR,PP,2,2,4,4,True,75.54019999224693,,

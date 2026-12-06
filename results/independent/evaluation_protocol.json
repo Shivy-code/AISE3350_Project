@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-06",
+  "expected_labels": "Visual inspection with AI assistance before inference; ours bottom left-to-right, theirs upper left-to-right after 180-degree rotation",
+  "classifier_and_strategy_source_sha256": {
+    "7": "792fcedb4211458d0e38f18be2414829b37000d3ffc4b82b5537d6d9c3167566",
+    "9": "010e691ece3e3e38c1aea0ac64540ac8ec2fc1962a59b3a06e2ef02a7c9e9f42",
+    "11": "5c450c0e1237f15da153402cf7fefbb7ab3311d7ba20ab7980c9cbfe638a10b5"
+  },
+  "tuning_on_test_images": false,
+  "capture_provenance": "Shiyu Sun confirmed direct camera capture without AI modification",
+  "scope": "10 newly supplied files; no threshold/model changes during evaluation",
+  "visual_audit": "All ten annotation images inspected with AI assistance; distinct hands and player assignment verified, counts 3,4,4,4,4,4,3,3,2,4. This is a visual audit, not instrumented landmark localization accuracy."
+}

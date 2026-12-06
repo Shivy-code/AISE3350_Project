@@ -1,0 +1,5 @@
+filename,missed_hands_original_image_positions,missed_count,visual_observation,interpretation
+gesture_01.png,Lower image-left Rock,1,The real hand is close to and partly cut by the left image boundary; no landmark detection.,Boundary truncation is a possible contributor; not experimentally isolated.
+gesture_07.png,Lower image-left Scissors,1,The midpoint crop cuts off raised fingertips; no landmark detection on this hand.,Fixed midpoint cropping is a possible contributor; no alternative crop tested.
+gesture_08.png,Lower image-left Scissors,1,The midpoint crop cuts off raised fingertips; no landmark detection on this hand.,Fixed midpoint cropping is a possible contributor; no alternative crop tested.
+gesture_09.png,Lower image-left Scissors; upper original image-left Scissors,2,Lower scissors fingertips are truncated by the midpoint crop. The upper scissors hand is visible in its crop but also missed.,Cropping may contribute to the lower miss; cause of upper miss remains unresolved.

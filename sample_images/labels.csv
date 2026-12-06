@@ -1,0 +1,6 @@
+﻿filename,ours,theirs,provenance,sha256
+sample_1.png,RS,SP,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged,0928df62cf9da5377bac0f4c5a10e543fcee920655f8efa95de0436f9ba44f54
+sample_2.png,PR,RS,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged,37450ccfafdf70e42cdbe26c087cee48bef362152b08d42eadb538a825d01f3b
+sample_3.png,PS,SP,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged,c8a930925ec131024e43300edaf11709b03605b57c356f266ac7b6f1d74606c7
+sample_4.png,RP,RR,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged,ca790ced02e76afc0d7210ac6e16968298bcc343b3eab871236cdad203b25b74
+sample_5.png,RR,PP,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged,3af50812465ed766ca455db32f1d4b7df7a14a82efbe0e665e17ec2a18484d33
