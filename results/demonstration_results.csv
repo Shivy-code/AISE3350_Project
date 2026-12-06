@@ -1,6 +1,6 @@
 Sample,Expected ours,Expected opponent,Detected ours,Detected opponent,Our hands,Opponent hands,Status,Time ms,Source
-1,RS,SP,RS,SP,2,2,PASS,94.04719999292865,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
-2,PR,RS,PR,RS,2,2,PASS,77.71919999504462,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
-3,PS,SP,PS,SP,2,2,PASS,83.39469996280968,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
-4,RP,RR,RP,RR,2,2,PASS,77.64259999385104,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
-5,RR,PP,RR,PP,2,2,PASS,80.24280000245199,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
+1,RS,SP,RS,SP,2,2,PASS,78.19609999933164,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
+2,PR,RS,PR,RS,2,2,PASS,76.87040000018897,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
+3,PS,SP,PS,SP,2,2,PASS,65.35430000076303,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
+4,RP,RR,RP,RR,2,2,PASS,66.59940000099596,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
+5,RR,PP,RR,PP,2,2,PASS,60.248799996770686,Camera photograph; AI lighting/shadow adjustments only; gestures/layout unchanged
