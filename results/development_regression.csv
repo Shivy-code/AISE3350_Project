@@ -1,0 +1,10 @@
+Expected,Detected,Hands,Correct slots,Pass
+RR,RR,2,2,True
+RP,RP,2,2,True
+RS,RS,2,2,True
+PR,PR,2,2,True
+PP,PP,2,2,True
+PS,PS,2,2,True
+SR,SR,2,2,True
+SP,SP,2,2,True
+SS,SS,2,2,True
